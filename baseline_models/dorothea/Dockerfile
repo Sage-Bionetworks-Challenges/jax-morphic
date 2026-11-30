@@ -26,7 +26,7 @@ RUN pip install --upgrade pip && \
     --break-system-packages \
     -r requirements.txt
 
-COPY --chown=user:user ctri_dorothea.csv.gz run_model.py .
+COPY --chown=user:user ctri_dorothea.csv.gz run_model.py ./
 
 # Set the main command of the image.
 # ENTRYPOINT is the executable; CMD supplies default arguments that can be

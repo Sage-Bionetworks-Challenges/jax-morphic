@@ -28,7 +28,7 @@ RUN pip install --upgrade pip && \
 
 # Resolve Ensembl IDs in the tinyatlas gene atlas to gene symbols at build
 # time since this requires network access.
-COPY --chown=user:user tinyatlas_human_cell_cycle.csv prepare_genes.py .
+COPY --chown=user:user tinyatlas_human_cell_cycle.csv prepare_genes.py ./
 RUN python prepare_genes.py
 
 COPY --chown=user:user run_model.py .
